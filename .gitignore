@@ -361,3 +361,16 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# =====================================================================
+# WORKSPACE CONVENTIONS (from Shared\Templates\gitignore, section 4)
+# =====================================================================
+# Staging file for the next commit message; consumed by Ship.ps1 or
+# Push-RepoToGitHub.ps1 and cleared at commit time. Never tracked.
+RECENT_CHANGES.txt
+
+# Claude Code worktrees and per-machine session state.
+.claude/
+
+# Local secrets scratch files.
+Secrets*.txt
